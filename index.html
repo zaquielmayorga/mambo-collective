@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Un social semanal de salsa en Barcelona. Descubre el plan y consulta los detalles de la próxima sesión.">
+  <title>Mambo Collective · Social de salsa en Barcelona</title>
+  <link rel="icon" href="mambo-el-social.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="evento.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="portadas.js"></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark header-brand" href="#inicio">
+        <svg class="brand-wordmark" aria-hidden="true" viewBox="202 297.5 78 19" width="117" height="28.5">
+          <image href="el-social-pista.jpg" width="480" height="321"/>
+        </svg>
+        <span class="sr-only" data-event-name>Mambo Collective</span>
+        <img class="brand-emblem" src="mambo-el-social.png" width="48" height="48" alt="El Social">
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#el-plan">El plan</a>
+        <a href="#proxima-sesion">Próxima sesión</a>
+        <a href="#consulta">Consultar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titular">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="short-line" aria-hidden="true"></span> Social semanal <span aria-hidden="true">/</span> Barcelona</p>
+          <h1 id="titular"><span>Baila</span> <em>salsa.</em></h1>
+          <p class="hero-intro">Un encuentro semanal para bailar salsa y compartir pista en Barcelona.</p>
+          <a class="button button-ink" href="https://mambocollective.sumupstore.com/categoria/eventos" data-main-ticket>Comprar ticket</a>
+        </div>
+
+        <section class="album-flow" aria-label="Portadas del social" data-flow data-current="plan">
+          <div class="flow-stage" data-flow-stage>
+            <article class="album-card" data-album="session" data-position="left">
+              <div class="album-turn">
+                <button class="album-front" type="button" aria-controls="portada-session" aria-expanded="false" disabled data-cover>Próxima sesión</button>
+                <div class="album-back" id="portada-session" aria-hidden="true" inert data-cover-back>
+                  <span class="album-back-title">Próxima sesión</span>
+                  <p>Consulta los detalles de la próxima cita en Barcelona.</p>
+                  <a href="#proxima-sesion">Ver próxima sesión</a>
+                  <button type="button" data-close-cover>Cerrar portada</button>
+                </div>
+              </div>
+              <div class="album-reflection" aria-hidden="true"></div>
+            </article>
+            <article class="album-card" data-album="plan" data-position="center">
+              <div class="album-turn">
+                <button class="album-front" type="button" aria-controls="portada-plan" aria-expanded="false" disabled data-cover>El plan</button>
+                <div class="album-back" id="portada-plan" aria-hidden="true" inert data-cover-back>
+                  <span class="album-back-title">El plan</span>
+                  <p>Un encuentro semanal para bailar salsa en Barcelona.</p>
+                  <a href="#el-plan">Ver el plan</a>
+                  <button type="button" data-close-cover>Cerrar portada</button>
+                </div>
+              </div>
+              <div class="album-reflection" aria-hidden="true"></div>
+            </article>
+            <article class="album-card" data-album="contact" data-position="right">
+              <div class="album-turn">
+                <button class="album-front" type="button" aria-controls="portada-contact" aria-expanded="false" disabled data-cover>Consulta</button>
+                <div class="album-back" id="portada-contact" aria-hidden="true" inert data-cover-back>
+                  <span class="album-back-title">Consulta</span>
+                  <p>Prepara tu pregunta sobre el social.</p>
+                  <a href="#consulta">Preparar una consulta</a>
+                  <button type="button" data-close-cover>Cerrar portada</button>
+                </div>
+              </div>
+              <div class="album-reflection" aria-hidden="true"></div>
+            </article>
+          </div>
+          <div class="flow-caption">
+            <span>Foto de El Social</span>
+            <div class="flow-controls" data-flow-controls hidden>
+              <p>Selecciona una portada o desliza para explorar.</p>
+              <div class="flow-shortcuts" role="group" aria-label="Abrir una sección del social">
+                <button type="button" data-open-album="session" aria-expanded="false" aria-controls="portada-session">Próxima sesión</button>
+                <button type="button" data-open-album="plan" aria-expanded="false" aria-controls="portada-plan">El plan</button>
+                <button type="button" data-open-album="contact" aria-expanded="false" aria-controls="portada-contact">Consulta</button>
+              </div>
+            </div>
+            <span class="sr-only" data-flow-status role="status"></span>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="session dark-section" id="proxima-sesion" aria-labelledby="titulo-sesion">
+      <div class="wrap session-inner">
+        <div class="section-intro">
+          <h2 id="titulo-sesion">Próxima<br>sesión.</h2>
+          <p class="session-status" data-session-status>Pendiente de confirmación</p>
+          <p data-session-summary>Consulta aquí los detalles de la próxima cita en Barcelona.</p>
+        </div>
+
+        <div class="session-details">
+          <dl class="session-list">
+            <div><dt>Día y fecha</dt><dd data-session-field="date">Por confirmar</dd></div>
+            <div><dt>Horario</dt><dd data-session-field="time">Por confirmar</dd></div>
+            <div><dt>Sala</dt><dd data-session-field="venue">Por confirmar</dd></div>
+            <div><dt>Dirección</dt><dd data-session-field="address">Por confirmar</dd></div>
+            <div><dt>Precio</dt><dd data-session-field="price">Por confirmar</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="button button-cream" href="#consulta">Preparar una consulta</a>
+            <a class="button button-outline" data-tickets-link hidden>Ver entradas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan" id="el-plan" aria-labelledby="titulo-plan">
+      <div class="wrap plan-inner">
+        <h2 id="titulo-plan">El plan es<br><em>bailar.</em></h2>
+        <div class="plan-copy">
+          <p>Un social es un encuentro para bailar en pareja. Cuando cambia la canción, puedes cambiar de pareja o seguir con la misma.</p>
+          <p>Si es tu primer social, puedes mirar un rato, seguir el ritmo y proponer un baile cuando te apetezca.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="consult dark-section" id="consulta" aria-labelledby="titulo-consulta">
+      <div class="wrap consult-inner">
+        <div class="section-intro">
+          <h2 id="titulo-consulta">¿Tienes<br>una duda?</h2>
+          <p data-contact-status>El canal de contacto está pendiente de confirmación. Puedes preparar y copiar tu consulta para usarla más adelante.</p>
+        </div>
+        <div class="draft">
+          <label for="mensaje">Tu consulta</label>
+          <textarea id="mensaje" rows="4" spellcheck="true">Hola, me interesa el social de salsa en Barcelona. ¿Cuándo y dónde será la próxima sesión?</textarea>
+          <div class="actions">
+            <button type="button" class="button button-light" data-copy-message hidden>Copiar consulta</button>
+            <a class="button button-outline" data-contact-link hidden>Abrir canal de contacto</a>
+          </div>
+          <p class="copy-feedback" data-copy-status role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#inicio"><span data-event-name>Mambo Collective</span></a>
+      <span>Social de salsa · Barcelona</span>
+      <a class="top-link" href="#inicio">Volver arriba</a>
+    </div>
+  </footer>
+</body>
+</html>
